@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="./styles/styles.css"> 
+</head>
+<body>
+    <header>
+        <h1>Welcome to Kiboigos</h1>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    
+    <!-- Main Content Section -->
+    <main>
+        <section id="home">
+            <h2>Home</h2>
+            <p>Welcome our website, you'll find services tha we offer.</p>
+        </section>
+        
+        <section id="about">
+            <h2>About</h2>
+            <p>We are a company dedicated to providing quality services to our clients.</p>
+        </section>
+        
+        <!-- Ordered List Section -->
+        <section id="services">
+            <h2>Services</h2>
+            <ol type="I">
+                <li>Anime Photo</li>
+                <li>Anime Merch</li>
+                <li>Poetry Books</li>
+                <li>Anime Figurines</li>
+                <li>Art</li>
+            </ol>
+        </section>
+        
+        <!-- External Image Section -->
+        <section>
+            <h2>Featured Image</h2>
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=872&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width="600">
+        </section>
+        
+        <!-- Contacts Table Section -->
+        <section class="contacts-table" id="contact">
+            <h2>Contacts</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Address</th>
+                        <th>Mobile</th>
+                        <th>Email</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Victor kiboigo</td>
+                        <td>123  Eldama Ravine</td>
+                        <td>13567899</td>
+                        <td>vicboigo@gmail.com</td>
+                    </tr>
+                    <tr>
+                        <td>Emily Nduta</td>
+                        <td>456 Elm St</td>
+                        <td>987-654-3210</td>
+                        <td>nduta@gmail.com</td>
+                    </tr>
+                    <tr>
+                        <td>limo robin</td>
+                        <td>789 Pine St</td>
+                        <td>555-123-4567</td>
+                        <td>robii@gmail.com</td>
+                    </tr>
+                    <tr>
+                        <td>Renny rono</td>
+                        <td>101 Maple St</td>
+                        <td>444-987-6543</td>
+                        <td>renny@gmail.com</td>
+                    </tr>
+                    <tr>
+                        <td>Kiboigo family</td>
+                        <td>202 Oak St</td>
+                        <td>333-678-1234</td>
+                        <td>kiboigo@gmail.com</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        
+        <!-- Registration Form Section -->
+        <section>
+            <h2>Registration Form</h2>
+            <form action="#" method="POST">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob" required>
+                
+                <label for="gender">Gender:</label>
+                <label for="male">Male</label>
+                <input type="radio" id="male" name="gender" value="male" required> 
+                <label for="female">Female</label>
+                <input type="radio" id="female" name="gender" value="female" required> 
+                
+                <label for="country">Country:</label>
+                <select id="country" name="country" required>
+                    <option value="">Select a country</option>
+                    <option value="usa">KEN</option>
+                    <option value="canada">UG</option>
+                    <option value="uk">TZ</option>
+                </select>
+                
+                <label>Interests:</label>
+                <input type="checkbox" id="sports" name="interests" value="sports"> <label for="sports">Sports</label>
+                <input type="checkbox" id="music" name="interests" value="music"> <label for="music">Music</label>
+                <input type="checkbox" id="travel" name="interests" value="travel"> <label for="travel">Travel</label>
+                
+                <button type="submit">Register</button>
+            </form>
+        </section>
+    </main>
+    
+    <!-- Footer Section -->
+    <footer>
+        <p>Contact us at: <a href="mailto:info@gmail.com">info@gmail.com</a></p>
+        <p>&copy; 2025 MwanikiTiffany. All rights reserved.</p>
+    </footer>
+</body>
+<script src="index.js"></script>
+</html>
